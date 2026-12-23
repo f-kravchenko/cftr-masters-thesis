@@ -1,0 +1,16 @@
+variant	rt_gentamicin	target_mrna	recoded_function	overall_response	responders	patients	note
+E60X	Low	Low	Low	Low	0	1	gentamicin 0/1 [21]
+Y122X	High	High	High	High	14	23	gentamicin 6/9 [5]; PTC124 8/14 [19]
+S434X	Moderate	High	High	Moderate			no patient data
+S466X	High	High	Low	Low			UGA allele; no patient data
+G542X	Moderate	High	Moderate	Moderate	14	29	gentamicin 0/1 [5], 0/4 [21], 0/3 [20]; PTC124 4/4 [22], 2/3 [18], 8/14 [19]
+R553X	Low	Low	Moderate	Low	1	7	gentamicin 0/1 [5], 0/3 [21], 0/1 [20]; PTC124 1/2 [19]
+R785X	Low	Low	High	Low			no patient data
+W846X	High	Low	High	Low	0	1	UGA allele; gentamicin 0/1 [19]
+Y1092X	Low	High	Moderate	Low	0	1	UAG allele; gentamicin 0/1 [21]
+E1104X	Low	High	Moderate	Low	1	2	gentamicin 1/2 [19]
+R1128X	Moderate	High	High	Moderate			no patient data
+R1162X	Low	High	High	Low	1	4	gentamicin 0/1 [5], 0/1 [21]; PTC124 1/2 [19]
+S1196X	High	High	High	High			no patient data
+W1282X	Moderate	High	High	Moderate	33	53	gentamicin 4/6 [23], 7/9 [13], 0/1 [5], 0/1 [21], 0/1 [20]; PTC124 12/17 [22], 8/14 [18], 2/4 [19]
+Q1313X	Low	High	High	Low	0	1	gentamicin 0/1 [19]

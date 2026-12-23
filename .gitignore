@@ -6,3 +6,4 @@ data/gencode47.gtf.gz
 data/ucsc/*.bb
 data/ucsc/*.bw
 NMDetectiveAI/
+results/cache/
